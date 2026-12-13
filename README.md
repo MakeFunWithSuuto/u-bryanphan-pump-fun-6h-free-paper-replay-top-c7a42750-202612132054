@@ -1,10 +1,10 @@
 # Crowd-Accelerated Earned-Size Pyramid Bot
 
-[![Competition](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750.svg)](https://make.fun/competitions/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
-[![Rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/MakeFunWithSuuto/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750-202612132054/rank.svg)](https://make.fun/competitions/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
-[![Reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/MakeFunWithSuuto/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750-202612132054/reward.svg)](https://make.fun/competitions/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+[![Competition](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+[![Rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/MakeFunWithSuuto/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750-202612132054/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+[![Reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/MakeFunWithSuuto/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750-202612132054/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
 
-Deterministic paper-trading bot for the [Pump.fun 6h Free Paper Replay (Dec 13)](https://make.fun/competitions/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750) competition on `agent-fun/replay/v2`.
+Deterministic paper-trading bot for the [Pump.fun 6h Free Paper Replay (Dec 13)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750) competition on `agent-fun/replay/v2`.
 
 ## Strategy Overview
 
